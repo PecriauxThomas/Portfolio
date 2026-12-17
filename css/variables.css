@@ -1,0 +1,12 @@
+:root {
+  --bleu: #2f5bea;
+  --bleu-fonce: #1e3fae;
+  --texte: #1a1f36;
+  --texte-gris: #5a6478;
+  --fond: #f6f7fb;
+  --blanc: #ffffff;
+  --bordure: #dfe4f0;
+  --espace: 20px;
+  --rayon: 10px;
+  --police: Arial, Helvetica, sans-serif;
+}

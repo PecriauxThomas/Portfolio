@@ -1,0 +1,243 @@
+/* ===== Base (mobile first) ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--fond);
+  color: var(--texte);
+  font-family: var(--police);
+  line-height: 1.6;
+}
+
+/* header, main et footer ont la même largeur centrée */
+header,
+main,
+footer {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+h1 { font-size: 30px; }
+h2 { font-size: 22px; }
+h3 { font-size: 18px; }
+
+a { color: var(--bleu); }
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* ===== En-tête et menu ===== */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--bordure);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  text-decoration: none;
+  color: var(--texte);
+}
+
+.logo img {
+  width: 36px;
+  height: 36px;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  display: block;
+  padding: 8px 14px;
+  border-radius: 6px;
+  color: var(--texte-gris);
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+nav a:hover {
+  background-color: var(--blanc);
+}
+
+/* page en cours */
+nav a.actif {
+  background-color: var(--bleu);
+  color: var(--blanc);
+}
+
+/* ===== Contenu ===== */
+main {
+  padding: 24px 0;
+  animation: apparition 0.8s;
+}
+
+.accroche {
+  color: var(--texte-gris);
+}
+
+/* blocs blancs : on groupe les sélecteurs */
+.carte,
+.encart,
+form {
+  background-color: var(--blanc);
+  border: 1px solid var(--bordure);
+  border-radius: var(--rayon);
+  padding: var(--espace);
+  margin-bottom: var(--espace);
+}
+
+.carte h2,
+.carte h3,
+.encart h3 {
+  margin-top: 0;
+}
+
+/* ===== Boutons ===== */
+.bouton {
+  display: inline-block;
+  margin: 0 10px 10px 0;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--bleu);
+  color: var(--blanc);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.bouton:hover {
+  background-color: var(--bleu-fonce);
+}
+
+/* ===== Mises en page : Grid ===== */
+/* le nombre de colonnes s'adapte tout seul à la largeur */
+.grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--espace);
+}
+
+.hero,
+.deux-colonnes {
+  display: grid;
+  gap: 30px;
+  align-items: start;
+}
+
+/* ===== Projets ===== */
+figure {
+  margin: 0;
+}
+
+figcaption {
+  font-size: 14px;
+  color: var(--texte-gris);
+  margin-top: 8px;
+}
+
+.etiquettes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+}
+
+.etiquettes li {
+  background-color: var(--fond);
+  color: var(--texte-gris);
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+/* ===== CV ===== */
+.date {
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+  color: var(--bleu);
+}
+
+/* ===== Formulaire ===== */
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 16px;
+  border: 1px solid var(--bordure);
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+textarea {
+  min-height: 120px;
+}
+
+.aide {
+  font-size: 14px;
+  color: var(--texte-gris);
+}
+
+#retour {
+  font-weight: bold;
+}
+
+/* ===== Pied de page ===== */
+footer {
+  padding: 16px 0;
+  border-top: 1px solid var(--bordure);
+  text-align: center;
+  font-size: 14px;
+  color: var(--texte-gris);
+}
+
+/* ===== Animation ===== */
+@keyframes apparition {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* ===== Tablette et plus (768px) ===== */
+@media (min-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+
+  .deux-colonnes {
+    grid-template-columns: 1.5fr 1fr;
+  }
+}

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacts - Thomas PECRIAUX</title>
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="index.html">
+        <img src="images/logo.png" alt="Logo TP" />
+        <span>Thomas PECRIAUX</span>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="cv.html">CV</a></li>
+          <li><a href="projets.html">Projets</a></li>
+          <li><a class="actif" href="contacts.html">Contacts</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Me contacter</h1>
+      <p class="accroche">
+        Vous cherchez un alternant pour la rentrée ? Écrivez-moi avec le
+        formulaire ou directement par e-mail.
+      </p>
+
+      <div class="deux-colonnes">
+        <section>
+          <h2>Formulaire</h2>
+
+          <form action="#" method="post">
+            <label for="nom">Nom et prénom</label>
+            <input type="text" id="nom" name="nom" required />
+
+            <label for="email">Adresse e-mail</label>
+            <input type="email" id="email" name="email" required />
+
+            <label for="sujet">Sujet</label>
+            <select id="sujet" name="sujet">
+              <option value="alternance">Proposition d'alternance</option>
+              <option value="projet">Question sur un projet</option>
+              <option value="autre">Autre</option>
+            </select>
+
+            <label for="message">Votre message</label>
+            <textarea id="message" name="message" required></textarea>
+
+            <p id="retour" role="status"></p>
+            <button type="submit" class="bouton">Envoyer</button>
+          </form>
+
+          <p class="aide">
+            Le formulaire n'envoie pas encore de message : HTML ne traite pas
+            les données, il faut un langage côté serveur (PHP, Node.js...).
+          </p>
+        </section>
+
+        <aside>
+          <div class="encart">
+            <h3>Mes coordonnées</h3>
+            <ul>
+              <li>Tél : <a href="tel:+33606463853">06 06 46 38 53</a></li>
+              <li>
+                E-mail :
+                <a href="mailto:thomaspecriaux6@gmail.com">thomaspecriaux6@gmail.com</a>
+              </li>
+              <li>20 rue de Neuchâtel, 62830 Samer</li>
+            </ul>
+          </div>
+
+          <div class="encart">
+            <h3>Alternance recherchée</h3>
+            <p>1 semaine en cours, 1 semaine en entreprise.</p>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer>
+      <p>
+        Thomas PECRIAUX - <a href="mailto:thomaspecriaux6@gmail.com">thomaspecriaux6@gmail.com</a>
+        - <a href="tel:+33606463853">06 06 46 38 53</a> - 62830 Samer - 2026
+      </p>
+    </footer>
+  </body>
+</html>
